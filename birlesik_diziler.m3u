@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/12-12-12.webp" group-title="💢12 12 12" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",12 12 12 S01E01
+https://storage.diziyou.love/episodes/184501_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/12-12-12.webp" group-title="💢12 12 12" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",12 12 12 S01E02
+https://storage.diziyou.love/episodes/184502_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/12-12-12.webp" group-title="💢12 12 12" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",12 12 12 S01E03
+https://storage.diziyou.love/episodes/184503_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/12-12-12.webp" group-title="💢12 12 12" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",12 12 12 S01E04
+https://storage.diziyou.love/episodes/184504_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/12-12-12.webp" group-title="💢12 12 12" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",12 12 12 S01E05
+https://storage.diziyou.love/episodes/184505_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/12-12-12.webp" group-title="💢12 12 12" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",12 12 12 S01E06
+https://storage.diziyou.love/episodes/184506_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZTI4ZGFmMmItOTNjZS00ZDBiLWJlZGUtZjI0ZjIxOTM4MjQ1XkEyXkFqcGc@._V1_.jpg" group-title="➾➾3 Body Problem (2024)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-13_08:24:46",3 Body Problem: Countdown S01E01
 https://ha.vixolity.com/vs/tt13016388/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZDBjZGJkN2ItM2MwNy00ZmE5LWEwYzUtMjYwOGYyNDVlMTc1XkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="➾➾3 Body Problem (2024)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-13_08:24:46",3 Body Problem: Destroyer of Worlds S01E03
@@ -163,23 +175,39 @@ https://ha.vixolity.com/vs/tt13623632/s1/e06
 https://ha.vixolity.com/vs/tt13623632/s1/e07
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/tssL6QBaKUkdXtmPUidrsREIEX5.jpg" group-title="Alien Earth" group-author="powerboard" group-time="2026-11-10_02:11:30",Alien Earth S01E08 - Gerçek Canavarlar
 https://ha.vixolity.com/vs/tt13623632/s1/e08
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/nBeFvjqdUBRByi11hm9tHgKEdf3.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E01 - Pilot
+#EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTRhMzU5YWUtNmY0Ny00OTU1LTg1ZjgtOGVhYWM2ODUyZTFiXkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="●✦ All's Fair  (2025)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",All's Fair : Carr Crash S02E08
+https://ha.vixolity.com/vs/tt30291387/s2/e08
+#EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZGRkNjU2MTQtZjgxOC00M2E5LThhMjItY2ZmMmVlZWFiMTYwXkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="●✦ All's Fair  (2025)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",All's Fair : Frenemies S02E07
+https://ha.vixolity.com/vs/tt30291387/s2/e07
+#EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BOTg2MzA4NjQtYzIzZC00ZGM4LTkwMzgtNmNjMGM3MTMyMDM2XkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="●✦ All's Fair  (2025)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",All's Fair : Going Down S02E02
+https://ha.vixolity.com/vs/tt30291387/s2/e02
+#EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BMDMzMDljYWItNmIwYy00OGMwLWI5MTYtZDJmMTA4M2UzOTU1XkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="●✦ All's Fair  (2025)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",All's Fair : Liberty Unleashed S02E05
+https://ha.vixolity.com/vs/tt30291387/s2/e05
+#EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTIzOTdkZTItOTE5ZC00YzM5LWExNTgtZGViNzA4ZDk5NTdiXkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="●✦ All's Fair  (2025)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",All's Fair : Queens S02E06
+https://ha.vixolity.com/vs/tt30291387/s2/e06
+#EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNWQ2ZGE1YzYtNjZlMS00NTA5LTg2YTItYmQxZTcwOGJkZDhiXkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="●✦ All's Fair  (2025)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",All's Fair : Thanksgiving Part One S02E03
+https://ha.vixolity.com/vs/tt30291387/s2/e03
+#EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZDk4Yjk5NmUtZjI4Yi00N2U0LWE1OTUtOWFkNWFmNzNmYTNlXkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="●✦ All's Fair  (2025)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",All's Fair : Thanksgiving Part Two S02E04
+https://ha.vixolity.com/vs/tt30291387/s2/e04
+#EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BN2U1NzdiM2QtYWYxMC00Zjg3LTlhMjEtZWJhZTlhOTI5MThiXkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="●✦ All's Fair  (2025)" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",All's Fair : The Scorpio Ball S02E01
+https://ha.vixolity.com/vs/tt30291387/s2/e01
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/nBeFvjqdUBRByi11hm9tHgKEdf3.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E01 - Pilot
 https://ha.vixolity.com/vs/tt30291387/s1/e01
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/9LkGCXj5Hf0OFYGtaeK98Ap6kAH.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E02 - Eski Zamanlar
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/9LkGCXj5Hf0OFYGtaeK98Ap6kAH.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E02 - Eski Zamanlar
 https://ha.vixolity.com/vs/tt30291387/s1/e02
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/A5R9d4rusAc09r58pxfI5xyyLzj.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E03 - İntikam İstiyorum
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/A5R9d4rusAc09r58pxfI5xyyLzj.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E03 - İntikam İstiyorum
 https://ha.vixolity.com/vs/tt30291387/s1/e03
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/hNohSVK1B04sWhYCQcUSfyzf6Lk.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E04 - Herkes Dansa
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/hNohSVK1B04sWhYCQcUSfyzf6Lk.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E04 - Herkes Dansa
 https://ha.vixolity.com/vs/tt30291387/s1/e04
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/f3hEtli3iwJ65wwxmkQnesL68WX.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E05 - Deniyorum
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/f3hEtli3iwJ65wwxmkQnesL68WX.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E05 - Deniyorum
 https://ha.vixolity.com/vs/tt30291387/s1/e05
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/1vIrOtucWwpQ4xFP9bEmP0ejjeF.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E06 - Boşanmak Ölüm Gibidir
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/1vIrOtucWwpQ4xFP9bEmP0ejjeF.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E06 - Boşanmak Ölüm Gibidir
 https://ha.vixolity.com/vs/tt30291387/s1/e06
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/4ZsHzg2hVz58HNJl7TRWoSMR2BV.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E07 S01E07
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/4ZsHzg2hVz58HNJl7TRWoSMR2BV.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E07 S01E07
 https://ha.vixolity.com/vs/tt30291387/s1/e07
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/eORsJbvcCmW7jE5AzTqrzEU9Dex.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E08 - Tanrım!
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/eORsJbvcCmW7jE5AzTqrzEU9Dex.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E08 - Tanrım!
 https://ha.vixolity.com/vs/tt30291387/s1/e08
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/gitx2CdFr7VX2dEtGJxZqUO3By7.jpg" group-title="All's Fair" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E09 - Büronun İç Yüzü
+#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/gitx2CdFr7VX2dEtGJxZqUO3By7.jpg" group-title="●✦ All's Fair  (2025)" group-author="powerboard" group-time="2026-11-10_02:11:30",All's Fair S01E09 - Büronun İç Yüzü
 https://ha.vixolity.com/vs/tt30291387/s1/e09
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/71aRrn1Bu3rIlIURFWAgFzLZkjf.jpg" group-title="American Horror Story" group-author="powerboard" group-time="2026-11-10_02:11:30",American Horror Story S01E01 - Pilot
 https://ha.vixolity.com/vs/tt1844624/s1/e01
@@ -709,6 +737,102 @@ https://ha.vixolity.com/vs/tt2560140/s4/e27
 https://ha.vixolity.com/vs/tt2560140/s4/e28
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/b2uOefkZtNxY6sn2UBstcedYQPf.jpg" group-title="Dear Hongrang" group-author="powerboard" group-time="2026-11-10_02:11:30",Ayrılıyor Yi - Benim Adım Jae-yi
 https://ha.vixolity.com/vs/tt27554348/s1/e08
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S01E01
+https://storage.diziyou.love/episodes/183401_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S01E02
+https://storage.diziyou.love/episodes/183402_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S01E03
+https://storage.diziyou.love/episodes/183403_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S01E04
+https://storage.diziyou.love/episodes/183404_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S01E05
+https://storage.diziyou.love/episodes/183405_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S01E06
+https://storage.diziyou.love/episodes/183406_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S01E07
+https://storage.diziyou.love/episodes/183407_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S01E08
+https://storage.diziyou.love/episodes/183408_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S02E01
+https://storage.diziyou.love/episodes/183409_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S02E02
+https://storage.diziyou.love/episodes/183410_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S02E03
+https://storage.diziyou.love/episodes/183411_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S02E04
+https://storage.diziyou.love/episodes/183412_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S02E05
+https://storage.diziyou.love/episodes/183413_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S02E06
+https://storage.diziyou.love/episodes/183414_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S02E07
+https://storage.diziyou.love/episodes/183415_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S02E08
+https://storage.diziyou.love/episodes/183416_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E01
+https://storage.diziyou.love/episodes/183417_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E02
+https://storage.diziyou.love/episodes/183418_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E03
+https://storage.diziyou.love/episodes/183419_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E04
+https://storage.diziyou.love/episodes/183420_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E05
+https://storage.diziyou.love/episodes/183421_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E06
+https://storage.diziyou.love/episodes/183422_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E07
+https://storage.diziyou.love/episodes/183423_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E08
+https://storage.diziyou.love/episodes/183424_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E09
+https://storage.diziyou.love/episodes/183425_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E10
+https://storage.diziyou.love/episodes/183426_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E11
+https://storage.diziyou.love/episodes/183427_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S03E12
+https://storage.diziyou.love/episodes/183428_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E01
+https://storage.diziyou.love/episodes/183429_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E02
+https://storage.diziyou.love/episodes/183430_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E03
+https://storage.diziyou.love/episodes/183431_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E04
+https://storage.diziyou.love/episodes/183432_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E05
+https://storage.diziyou.love/episodes/183433_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E06
+https://storage.diziyou.love/episodes/183434_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E07
+https://storage.diziyou.love/episodes/183435_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E08
+https://storage.diziyou.love/episodes/183436_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E09
+https://storage.diziyou.love/episodes/183437_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E10
+https://storage.diziyou.love/episodes/183438_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E11
+https://storage.diziyou.love/episodes/183439_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S04E12
+https://storage.diziyou.love/episodes/183440_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S05E01
+https://storage.diziyou.love/episodes/183441_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S05E02
+https://storage.diziyou.love/episodes/183442_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S05E03
+https://storage.diziyou.love/episodes/183443_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S05E04
+https://storage.diziyou.love/episodes/183444_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S05E05
+https://storage.diziyou.love/episodes/183445_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S05E06
+https://storage.diziyou.love/episodes/183446_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S05E07
+https://storage.diziyou.love/episodes/183447_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/babylon-berlin.webp" group-title="💢Babylon Berlin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Babylon Berlin S05E08
+https://storage.diziyou.love/episodes/183448_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/uOTbf7hvWzapH00Omwaxq6wIa4c.jpg" group-title="Bahar Esintisi" group-author="powerboard" group-time="2026-11-10_02:11:30",Bahar Esintisi S01E01 - Senin Amcan... O Adam Mı?
 https://ha.vixolity.com/vs/tt39137681/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/ly00dZMYpi2kfiEHP2FGml1DlkC.jpg" group-title="Bahar Esintisi" group-author="powerboard" group-time="2026-11-10_02:11:30",Bahar Esintisi S01E02 - Senin Amcanın... İşi Mi Var?
@@ -915,6 +1039,30 @@ https://ha.vixolity.com/vs/tt33034757/s1/e08
 https://ha.vixolity.com/vs/tt18224594/s1/e02
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/qncLWbZi3QkN5HgIl62CM9jRrpC.jpg" group-title="Dear Hongrang" group-author="powerboard" group-time="2026-11-10_02:11:30",Bitmedi Jin - Kardeşim Mu-jin
 https://ha.vixolity.com/vs/tt27554348/s1/e06
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S01E01
+https://storage.diziyou.love/episodes/112701_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S01E02
+https://storage.diziyou.love/episodes/112702_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S01E03
+https://storage.diziyou.love/episodes/112703_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S01E04
+https://storage.diziyou.love/episodes/112704_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S01E05
+https://storage.diziyou.love/episodes/112705_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S01E06
+https://storage.diziyou.love/episodes/112706_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S02E01
+https://storage.diziyou.love/episodes/112707_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S02E02
+https://storage.diziyou.love/episodes/112708_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S02E03
+https://storage.diziyou.love/episodes/112709_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S02E04
+https://storage.diziyou.love/episodes/112710_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S02E05
+https://storage.diziyou.love/episodes/112711_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/black-doves.webp" group-title="💢Black Doves" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Black Doves S02E06
+https://storage.diziyou.love/episodes/112712_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/9w27Lgeq8KVxhz4ysygT6ranxf1.jpg" group-title="Black Mirror" group-author="powerboard" group-time="2026-11-10_02:11:30",Black Mirror S01E01 - Milli Marş
 https://ha.vixolity.com/vs/tt2085059/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/c62HKSbeTRkatK223O3m58CmmPd.jpg" group-title="Black Mirror" group-author="powerboard" group-time="2026-11-10_02:11:30",Black Mirror S01E02 - On Beş Milyon Hak
@@ -1185,6 +1333,22 @@ https://ha.vixolity.com/vs/tt7366338/s1/e03
 https://ha.vixolity.com/vs/tt7366338/s1/e04
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/mgXm2Y6SOFDHtD5thi2LmS7uQBj.jpg" group-title="Chernobyl" group-author="powerboard" group-time="2026-11-10_02:11:30",Chernobyl S01E05 - Vichnaya Pamyat
 https://ha.vixolity.com/vs/tt7366338/s1/e05
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/chiaroscuro.webp" group-title="💢ChiaroScuro" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",ChiaroScuro S01E01
+https://storage.diziyou.love/episodes/185001_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/chiaroscuro.webp" group-title="💢ChiaroScuro" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",ChiaroScuro S01E02
+https://storage.diziyou.love/episodes/185002_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/chiaroscuro.webp" group-title="💢ChiaroScuro" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",ChiaroScuro S01E03
+https://storage.diziyou.love/episodes/185003_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/chiaroscuro.webp" group-title="💢ChiaroScuro" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",ChiaroScuro S01E04
+https://storage.diziyou.love/episodes/185004_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/chiaroscuro.webp" group-title="💢ChiaroScuro" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",ChiaroScuro S01E05
+https://storage.diziyou.love/episodes/185005_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/chiaroscuro.webp" group-title="💢ChiaroScuro" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",ChiaroScuro S01E06
+https://storage.diziyou.love/episodes/185006_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/chiaroscuro.webp" group-title="💢ChiaroScuro" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",ChiaroScuro S01E07
+https://storage.diziyou.love/episodes/185007_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/chiaroscuro.webp" group-title="💢ChiaroScuro" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",ChiaroScuro S01E08
+https://storage.diziyou.love/episodes/185008_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/fVy6isuyhhwOpS8vW0keREibEyY.jpg" group-title="Chief of War" group-author="powerboard" group-time="2026-11-10_02:11:30",Chief of War S01E01 - Savaş Şefi
 https://ha.vixolity.com/vs/tt19381692/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/oKNCKkpmDra7fgD98GQI3lpAxr7.jpg" group-title="Chief of War" group-author="powerboard" group-time="2026-11-10_02:11:30",Chief of War S01E02 - Değişen Akıntılar
@@ -1203,6 +1367,44 @@ https://ha.vixolity.com/vs/tt19381692/s1/e07
 https://ha.vixolity.com/vs/tt19381692/s1/e08
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/qPrXtYc3j3f8qJcmIWcT5VSW1H3.jpg" group-title="Chief of War" group-author="powerboard" group-time="2026-11-10_02:11:30",Chief of War S01E09 - Kara Çöl
 https://ha.vixolity.com/vs/tt19381692/s1/e09
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E01
+https://storage.diziyou.love/episodes/179101_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E02
+https://storage.diziyou.love/episodes/179102_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E03
+https://storage.diziyou.love/episodes/179103_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E04
+https://storage.diziyou.love/episodes/179104_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E05
+https://storage.diziyou.love/episodes/179105_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E06
+https://storage.diziyou.love/episodes/179106_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E07
+https://storage.diziyou.love/episodes/179107_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E08
+https://storage.diziyou.love/episodes/179108_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E09
+https://storage.diziyou.love/episodes/179109_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E10
+https://storage.diziyou.love/episodes/179110_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E11
+https://storage.diziyou.love/episodes/179111_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S01E12
+https://storage.diziyou.love/episodes/179112_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S02E01
+https://storage.diziyou.love/episodes/179113_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S02E02
+https://storage.diziyou.love/episodes/179114_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S02E03
+https://storage.diziyou.love/episodes/179115_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S02E04
+https://storage.diziyou.love/episodes/179116_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S02E05
+https://storage.diziyou.love/episodes/179117_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S02E06
+https://storage.diziyou.love/episodes/179118_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/cia.webp" group-title="💢CIA" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",CIA S02E07
+https://storage.diziyou.love/episodes/179119_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/cbOOHuurtiG7XluczaWr0y9SO1q.jpg" group-title="Daredevil Born Again" group-author="powerboard" group-time="2026-11-10_02:11:30",Daredevil Born Again S01E01 - Cennette Yarım Saat
 https://ha.vixolity.com/vs/tt18923754/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/qOJE3sylDFZpA8FzDkD9Z2sfAw8.jpg" group-title="Daredevil Born Again" group-author="powerboard" group-time="2026-11-10_02:11:30",Daredevil Born Again S01E02 - Algı
@@ -2979,6 +3181,32 @@ https://ha.vixolity.com/vs/tt11379026/s5/e06
 https://ha.vixolity.com/vs/tt11379026/s5/e07
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/fHcW2Lw9g19LcjWaIDekib7daVU.jpg" group-title="Ghosts" group-author="powerboard" group-time="2026-11-10_02:11:30",Ghosts S05E08 S01E08
 https://ha.vixolity.com/vs/tt11379026/s5/e08
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gomorrah-the-origins.webp" group-title="💢Gomorrah: The Origins" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gomorrah: The Origins S01E01
+https://storage.diziyou.love/episodes/183101_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gomorrah-the-origins.webp" group-title="💢Gomorrah: The Origins" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gomorrah: The Origins S01E02
+https://storage.diziyou.love/episodes/183102_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gomorrah-the-origins.webp" group-title="💢Gomorrah: The Origins" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gomorrah: The Origins S01E03
+https://storage.diziyou.love/episodes/183103_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gomorrah-the-origins.webp" group-title="💢Gomorrah: The Origins" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gomorrah: The Origins S01E04
+https://storage.diziyou.love/episodes/183104_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gomorrah-the-origins.webp" group-title="💢Gomorrah: The Origins" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gomorrah: The Origins S01E05
+https://storage.diziyou.love/episodes/183105_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gomorrah-the-origins.webp" group-title="💢Gomorrah: The Origins" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gomorrah: The Origins S01E06
+https://storage.diziyou.love/episodes/183106_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gordon.webp" group-title="💢Gordon" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gordon S01E01
+https://storage.diziyou.love/episodes/185201_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gordon.webp" group-title="💢Gordon" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gordon S01E02
+https://storage.diziyou.love/episodes/185202_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gordon.webp" group-title="💢Gordon" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gordon S01E03
+https://storage.diziyou.love/episodes/185203_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gordon.webp" group-title="💢Gordon" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gordon S01E04
+https://storage.diziyou.love/episodes/185204_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gordon.webp" group-title="💢Gordon" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gordon S01E05
+https://storage.diziyou.love/episodes/185205_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gordon.webp" group-title="💢Gordon" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gordon S01E06
+https://storage.diziyou.love/episodes/185206_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/gordon.webp" group-title="💢Gordon" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Gordon S01E07
+https://storage.diziyou.love/episodes/185207_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/vR83wi1JaTsEx29iCv4WuLNWn4h.jpg" group-title="Günah" group-author="powerboard" group-time="2026-11-10_02:11:30",Günah S01E01 - Seni Uyarıyorum
 https://ha.vixolity.com/vs/tt33501959/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/koeYpAkJcXBFC4mUB0paUZCLZOt.jpg" group-title="Günah" group-author="powerboard" group-time="2026-11-10_02:11:30",Günah S01E02 - Kimliği Belirsiz Adam 1
@@ -3953,6 +4181,80 @@ https://ha.vixolity.com/vs/tt31844356/s1/e04
 https://ha.vixolity.com/vs/tt31844356/s1/e05
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/tt51pZzPiX98KV8c5YdLAKiDcYf.jpg" group-title="Les Disparues de la gare" group-author="powerboard" group-time="2026-11-10_02:11:30",Les Disparues de la gare S01E06 S01E06
 https://ha.vixolity.com/vs/tt31844356/s1/e06
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E01
+https://storage.diziyou.love/episodes/181801_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E02
+https://storage.diziyou.love/episodes/181802_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E03
+https://storage.diziyou.love/episodes/181803_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E04
+https://storage.diziyou.love/episodes/181804_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E05
+https://storage.diziyou.love/episodes/181805_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E06
+https://storage.diziyou.love/episodes/181806_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E07
+https://storage.diziyou.love/episodes/181807_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E08
+https://storage.diziyou.love/episodes/181808_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E09
+https://storage.diziyou.love/episodes/181809_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E10
+https://storage.diziyou.love/episodes/181810_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E11
+https://storage.diziyou.love/episodes/181811_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/love-in-disguise.webp" group-title="💢Love in Disguise" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Love in Disguise S01E12
+https://storage.diziyou.love/episodes/181812_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S01E01
+https://storage.diziyou.love/episodes/19301_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S01E02
+https://storage.diziyou.love/episodes/19302_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S01E03
+https://storage.diziyou.love/episodes/19303_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S01E04
+https://storage.diziyou.love/episodes/19304_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S01E05
+https://storage.diziyou.love/episodes/19305_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S02E01
+https://storage.diziyou.love/episodes/19306_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S02E02
+https://storage.diziyou.love/episodes/19307_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S02E03
+https://storage.diziyou.love/episodes/19308_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S02E04
+https://storage.diziyou.love/episodes/19309_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S02E05
+https://storage.diziyou.love/episodes/19310_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S03E01
+https://storage.diziyou.love/episodes/19311_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S03E02
+https://storage.diziyou.love/episodes/19312_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S03E03
+https://storage.diziyou.love/episodes/19313_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S03E04
+https://storage.diziyou.love/episodes/19314_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S03E05
+https://storage.diziyou.love/episodes/19315_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S03E06
+https://storage.diziyou.love/episodes/19316_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S03E07
+https://storage.diziyou.love/episodes/19317_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S04E01
+https://storage.diziyou.love/episodes/19318_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S04E02
+https://storage.diziyou.love/episodes/19319_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S04E03
+https://storage.diziyou.love/episodes/19320_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S04E04
+https://storage.diziyou.love/episodes/19321_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S04E05
+https://storage.diziyou.love/episodes/19322_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S04E06
+https://storage.diziyou.love/episodes/19323_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S04E07
+https://storage.diziyou.love/episodes/19324_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/lupin.webp" group-title="💢Lupin" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Lupin S04E08
+https://storage.diziyou.love/episodes/19325_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/sc30mRWwxbujsoMvd3VsIzFy6NL.jpg" group-title="Made in Korea" group-author="powerboard" group-time="2026-11-10_02:11:30",Made in Korea S01E01 S01E01
 https://ha.vixolity.com/vs/tt33298903/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/p9KzOFpGF7xNJt6mqHgorWPsOsV.jpg" group-title="Made in Korea" group-author="powerboard" group-time="2026-11-10_02:11:30",Made in Korea S01E02 S01E02
@@ -4219,6 +4521,12 @@ https://ha.vixolity.com/vs/tt19853270/s1/e06
 https://ha.vixolity.com/vs/tt19853270/s1/e07
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/nKcQDgoKQTsJQToGDdCL5N5fD0l.jpg" group-title="Murdaugh Death in the Family" group-author="powerboard" group-time="2026-11-10_02:11:30",Murdaugh Death in the Family S01E08 S01E08
 https://ha.vixolity.com/vs/tt19853270/s1/e08
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/murder-in-galicia.webp" group-title="💢Murder in Galicia" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Murder in Galicia S01E01
+https://storage.diziyou.love/episodes/184901_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/murder-in-galicia.webp" group-title="💢Murder in Galicia" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Murder in Galicia S01E02
+https://storage.diziyou.love/episodes/184902_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/murder-in-galicia.webp" group-title="💢Murder in Galicia" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Murder in Galicia S01E03
+https://storage.diziyou.love/episodes/184903_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNWJkOWQwMDQtMTc4MC00Y2Q0LTlhZDUtMDFmM2ZmZTdlOTMzXkEyXkFqcGc@._V1_QL75_UX800_.jpg" group-title="❉ Blade Runner 2099" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-12_09:48:50",My Lord S01E05
 https://ha.vixolity.com/vs/tt18224594/s1/e05
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/aqq5s8fgziqGBFc6TxgTVZNx9qG.jpg" group-title="Nautilus" group-author="powerboard" group-time="2026-11-10_02:11:30",Nautilus S01E01 - Anahata
@@ -4273,6 +4581,38 @@ https://ha.vixolity.com/vs/tt33035373/s1/e04
 https://ha.vixolity.com/vs/tt33035373/s1/e05
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/iw6hFVQ8ItYOGS4excmauXnyEI5.jpg" group-title="Ne Yaptığını Biliyorum" group-author="powerboard" group-time="2026-11-10_02:11:30",Ne Yaptığını Biliyorum S01E06 S01E06
 https://ha.vixolity.com/vs/tt33035373/s1/e06
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/neagley.webp" group-title="💢Neagley" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Neagley S01E01
+https://storage.diziyou.love/episodes/175101_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/neagley.webp" group-title="💢Neagley" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Neagley S01E02
+https://storage.diziyou.love/episodes/175102_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/neagley.webp" group-title="💢Neagley" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Neagley S01E03
+https://storage.diziyou.love/episodes/175103_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/neagley.webp" group-title="💢Neagley" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Neagley S01E04
+https://storage.diziyou.love/episodes/175104_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/neagley.webp" group-title="💢Neagley" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Neagley S01E05
+https://storage.diziyou.love/episodes/175105_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/neagley.webp" group-title="💢Neagley" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Neagley S01E06
+https://storage.diziyou.love/episodes/175106_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/neagley.webp" group-title="💢Neagley" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Neagley S01E07
+https://storage.diziyou.love/episodes/175107_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/neagley.webp" group-title="💢Neagley" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Neagley S01E08
+https://storage.diziyou.love/episodes/175108_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/nocturne.webp" group-title="💢Nocturne" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Nocturne S01E01
+https://storage.diziyou.love/episodes/182401_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/nocturne.webp" group-title="💢Nocturne" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Nocturne S01E02
+https://storage.diziyou.love/episodes/182402_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/nocturne.webp" group-title="💢Nocturne" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Nocturne S01E03
+https://storage.diziyou.love/episodes/182403_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/nocturne.webp" group-title="💢Nocturne" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Nocturne S01E04
+https://storage.diziyou.love/episodes/182404_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/nocturne.webp" group-title="💢Nocturne" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Nocturne S01E05
+https://storage.diziyou.love/episodes/182405_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/nocturne.webp" group-title="💢Nocturne" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Nocturne S01E06
+https://storage.diziyou.love/episodes/182406_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/nocturne.webp" group-title="💢Nocturne" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Nocturne S01E07
+https://storage.diziyou.love/episodes/182407_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/nocturne.webp" group-title="💢Nocturne" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Nocturne S01E08
+https://storage.diziyou.love/episodes/182408_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/3uUP0ot0JgJyFpaNBT5Lawi9YWf.jpg" group-title="Néro" group-author="powerboard" group-time="2026-11-10_02:11:30",Néro S01E01 - Suikastçı
 https://ha.vixolity.com/vs/tt32400599/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/pnGPuShuE6jLhEszI7cx7MKAWlp.jpg" group-title="Néro" group-author="powerboard" group-time="2026-11-10_02:11:30",Néro S01E02 - Cadı
@@ -4669,6 +5009,36 @@ https://ha.vixolity.com/vs/tt31407116/s1/e08
 https://ha.vixolity.com/vs/tt31407116/s1/e09
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/fqtdvIlnhqwzYr3chlaAh3pG2wT.jpg" group-title="PULSE" group-author="powerboard" group-time="2026-11-10_02:11:30",PULSE S01E10 - Kennedy Hastanesi
 https://ha.vixolity.com/vs/tt31407116/s1/e10
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E01
+https://storage.diziyou.love/episodes/164301_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E02
+https://storage.diziyou.love/episodes/164302_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E03
+https://storage.diziyou.love/episodes/164303_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E04
+https://storage.diziyou.love/episodes/164304_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E05
+https://storage.diziyou.love/episodes/164305_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E06
+https://storage.diziyou.love/episodes/164306_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E07
+https://storage.diziyou.love/episodes/164307_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E08
+https://storage.diziyou.love/episodes/164308_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S01E09
+https://storage.diziyou.love/episodes/164309_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S02E01
+https://storage.diziyou.love/episodes/164310/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S02E02
+https://storage.diziyou.love/episodes/164311/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S02E03
+https://storage.diziyou.love/episodes/164312/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S02E04
+https://storage.diziyou.love/episodes/164313/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S02E05
+https://storage.diziyou.love/episodes/164314/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/r-j-decker.webp" group-title="💢R.J. Decker" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",R.J. Decker S02E06
+https://storage.diziyou.love/episodes/164315/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/pEM2dl0FvKLt3ClQwCYwViYQZzO.jpg" group-title="Raised by Wolves" group-author="powerboard" group-time="2026-11-10_02:11:30",Raised by Wolves S01E01 - Kurtların Çocukları
 https://ha.vixolity.com/vs/tt9170108/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/j9wGe5HIXgXw8Z81WlH9pSOryTf.jpg" group-title="Raised by Wolves" group-author="powerboard" group-time="2026-11-10_02:11:30",Raised by Wolves S01E02 - Pentagram
@@ -5077,6 +5447,16 @@ https://ha.vixolity.com/vs/tt38566460/s1/e03
 https://ha.vixolity.com/vs/tt38566460/s1/e04
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/5jg5ewfNJLVmq2Qhru2wQrOUsbP.jpg" group-title="Sicilya Ekspresi" group-author="powerboard" group-time="2026-11-10_02:11:30",Sicilya Ekspresi S01E05 S01E05
 https://ha.vixolity.com/vs/tt38566460/s1/e05
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/silent-night.webp" group-title="💢Silent Night" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Silent Night S01E01
+https://storage.diziyou.love/episodes/184801/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/silent-night.webp" group-title="💢Silent Night" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Silent Night S01E02
+https://storage.diziyou.love/episodes/184802/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/silent-night.webp" group-title="💢Silent Night" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Silent Night S01E03
+https://storage.diziyou.love/episodes/184803/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/silent-night.webp" group-title="💢Silent Night" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Silent Night S01E04
+https://storage.diziyou.love/episodes/184804/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/silent-night.webp" group-title="💢Silent Night" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",Silent Night S01E05
+https://storage.diziyou.love/episodes/184805/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/rpZhJcWPpyLvPC5Vid61GD6JHVu.jpg" group-title="Silo" group-author="powerboard" group-time="2026-11-10_02:11:30",Silo S01E01 - Özgürlük Günü
 https://ha.vixolity.com/vs/tt14688458/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/bRYHFClG8YkTJTy8fx73hgCd8Ac.jpg" group-title="Silo" group-author="powerboard" group-time="2026-11-10_02:11:30",Silo S01E02 - Holston'ın Seçimi
@@ -6053,6 +6433,22 @@ https://ha.vixolity.com/vs/tt26656917/s1/e08
 https://ha.vixolity.com/vs/tt26656917/s1/e09
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/6vHF8JZMZBbi7QBzN10tRPhxINR.jpg" group-title="The Agency Central Intelligence" group-author="powerboard" group-time="2026-11-10_02:11:30",The Agency Central Intelligence S01E10 S01E10
 https://ha.vixolity.com/vs/tt26656917/s1/e10
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-altruists.webp" group-title="💢The Altruists" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Altruists S01E01
+https://storage.diziyou.love/episodes/185301_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-altruists.webp" group-title="💢The Altruists" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Altruists S01E02
+https://storage.diziyou.love/episodes/185302_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-altruists.webp" group-title="💢The Altruists" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Altruists S01E03
+https://storage.diziyou.love/episodes/185303_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-altruists.webp" group-title="💢The Altruists" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Altruists S01E04
+https://storage.diziyou.love/episodes/185304_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-altruists.webp" group-title="💢The Altruists" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Altruists S01E05
+https://storage.diziyou.love/episodes/185305_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-altruists.webp" group-title="💢The Altruists" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Altruists S01E06
+https://storage.diziyou.love/episodes/185306_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-altruists.webp" group-title="💢The Altruists" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Altruists S01E07
+https://storage.diziyou.love/episodes/185307_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-altruists.webp" group-title="💢The Altruists" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Altruists S01E08
+https://storage.diziyou.love/episodes/185308_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/sDZnAzc00xKvv462IcpMeEMrF1P.jpg" group-title="The Beast in Me" group-author="powerboard" group-time="2026-11-10_02:11:30",The Beast in Me S01E01 - Ters Ruh
 https://ha.vixolity.com/vs/tt31974367/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/r2aDfbL26zVfyKeXboefokDnr4F.jpg" group-title="The Beast in Me" group-author="powerboard" group-time="2026-11-10_02:11:30",The Beast in Me S01E02 - Yalnız Kalmak İstemiyorum
@@ -6447,6 +6843,22 @@ https://ha.vixolity.com/vs/tt2741602/s10/e14
 https://ha.vixolity.com/vs/tt2741602/s10/e15
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/ohFtyYE6jSLxxl618Pi4O7lLpcL.jpg" group-title="The Blacklist" group-author="powerboard" group-time="2026-11-10_02:11:30",The Blacklist S10E16 - Blair Foster
 https://ha.vixolity.com/vs/tt2741602/s10/e16
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-blue-road.webp" group-title="💢The Blue Road" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Blue Road S01E01
+https://storage.diziyou.love/episodes/185501_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-blue-road.webp" group-title="💢The Blue Road" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Blue Road S01E02
+https://storage.diziyou.love/episodes/185502_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-blue-road.webp" group-title="💢The Blue Road" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Blue Road S01E03
+https://storage.diziyou.love/episodes/185503_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-blue-road.webp" group-title="💢The Blue Road" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Blue Road S01E04
+https://storage.diziyou.love/episodes/185504_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-blue-road.webp" group-title="💢The Blue Road" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Blue Road S01E05
+https://storage.diziyou.love/episodes/185505_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-blue-road.webp" group-title="💢The Blue Road" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Blue Road S01E06
+https://storage.diziyou.love/episodes/185506_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-blue-road.webp" group-title="💢The Blue Road" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Blue Road S01E07
+https://storage.diziyou.love/episodes/185507_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-blue-road.webp" group-title="💢The Blue Road" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Blue Road S01E08
+https://storage.diziyou.love/episodes/185508_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/83vFYTHtCqWwaDtZluSU8bmnFYG.jpg" group-title="The Boys" group-author="powerboard" group-time="2026-11-10_02:11:30",The Boys S01E01 - Oyunun Adı
 https://ha.vixolity.com/vs/tt1190634/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/1XzqWHBFvddrO2sazXzaCTtFEeA.jpg" group-title="The Boys" group-author="powerboard" group-time="2026-11-10_02:11:30",The Boys S01E02 - Vişne
@@ -6713,6 +7125,14 @@ https://ha.vixolity.com/vs/tt3581920/s2/e05
 https://ha.vixolity.com/vs/tt3581920/s2/e06
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/4IZqCZRmBq9LifHFQkYA1QqqE0x.jpg" group-title="The Last of Us" group-author="powerboard" group-time="2026-11-10_02:11:30",The Last of Us S02E07 - Yakınsama
 https://ha.vixolity.com/vs/tt3581920/s2/e07
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-law-of-beasts.webp" group-title="💢The Law of Beasts" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Law of Beasts S01E01
+https://storage.diziyou.love/episodes/185101_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-law-of-beasts.webp" group-title="💢The Law of Beasts" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Law of Beasts S01E02
+https://storage.diziyou.love/episodes/185102_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-law-of-beasts.webp" group-title="💢The Law of Beasts" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Law of Beasts S01E03
+https://storage.diziyou.love/episodes/185103_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/the-law-of-beasts.webp" group-title="💢The Law of Beasts" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",The Law of Beasts S01E04
+https://storage.diziyou.love/episodes/185104_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/p8UN6B4M1zW8AhRz0OCOx0aoxCz.jpg" group-title="The Lowdown" group-author="powerboard" group-time="2026-11-10_02:11:30",The Lowdown S01E01 S01E01
 https://ha.vixolity.com/vs/tt31289994/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/gcCwhVkrnrLbygYvqadAxX1JNXg.jpg" group-title="The Lowdown" group-author="powerboard" group-time="2026-11-10_02:11:30",The Lowdown S01E02 S01E02
@@ -7769,6 +8189,22 @@ https://ha.vixolity.com/vs/tt5180504/s4/e06
 https://ha.vixolity.com/vs/tt5180504/s4/e07
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/ypXmVKO23UsMycxgkKgTfmJisKv.jpg" group-title="The Witcher" group-author="powerboard" group-time="2026-11-10_02:11:30",The Witcher S04E08 - Ateşle İmtihan
 https://ha.vixolity.com/vs/tt5180504/s4/e08
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/this-city-is-ours.webp" group-title="💢This City Is Ours" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",This City Is Ours S01E01
+https://storage.diziyou.love/episodes/184101_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/this-city-is-ours.webp" group-title="💢This City Is Ours" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",This City Is Ours S01E02
+https://storage.diziyou.love/episodes/184102_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/this-city-is-ours.webp" group-title="💢This City Is Ours" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",This City Is Ours S01E03
+https://storage.diziyou.love/episodes/184103_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/this-city-is-ours.webp" group-title="💢This City Is Ours" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",This City Is Ours S01E04
+https://storage.diziyou.love/episodes/184104_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/this-city-is-ours.webp" group-title="💢This City Is Ours" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",This City Is Ours S01E05
+https://storage.diziyou.love/episodes/184105_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/this-city-is-ours.webp" group-title="💢This City Is Ours" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",This City Is Ours S01E06
+https://storage.diziyou.love/episodes/184106_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/this-city-is-ours.webp" group-title="💢This City Is Ours" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",This City Is Ours S01E07
+https://storage.diziyou.love/episodes/184107_tr/play.m3u8
+#EXTINF:0 type="video" tvg-logo="https://cdn.diziyou.love/wp-content/uploads/posters/this-city-is-ours.webp" group-title="💢This City Is Ours" group-author="📺 YENİ DİZİ [powerboard]" group-time="2026-12-14_07:41:20",This City Is Ours S01E08
+https://storage.diziyou.love/episodes/184108_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/l3SNFqVvpGZWg5USgPMXwSIHr19.jpg" group-title="Tom Clancy'den Jack Ryan" group-author="powerboard" group-time="2026-11-10_02:11:30",Tom Clancy'den Jack Ryan S01E01 - Pilot
 https://ha.vixolity.com/vs/tt5057054/s1/e01
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w400/1OyiIzJ07gAsvaFILfVF40ggbAp.jpg" group-title="Tom Clancy'den Jack Ryan" group-author="powerboard" group-time="2026-11-10_02:11:30",Tom Clancy'den Jack Ryan S01E02 - Fransız Bağlantısı
@@ -8895,7 +9331,3 @@ https://ha.vixolity.com/vs/tt18265192/s1/e10
 https://storage.diziyou.one/episodes/115537_tr/play.m3u8
 #EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w500/d7PIRa6ez7ZEl9D4JUrnSsmcnVD.jpg" group-title="The Dragon Prince" group-author="powerboard" group-time="2026-04-04_22:16:09",The Dragon Prince-S05E04
 https://storage.diziyou.one/episodes/115540_tr/play.m3u8
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w500/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg" group-title="The Office" group-author="powerboard" group-time="2026-04-04_22:16:09",The Office-S08E14
-https://storage.diziyou.one/episodes/50759_tr/play.m3u8
-#EXTINF:0 type="video" tvg-logo="https://image.tmdb.org/t/p/w500/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg" group-title="The Office" group-author="powerboard" group-time="2026-04-04_22:16:09",The Office-S09E20
-https://storage.diziyou.one/episodes/50789_tr/play.m3u8
